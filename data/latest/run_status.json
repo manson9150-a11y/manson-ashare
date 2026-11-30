@@ -1,14 +1,14 @@
 {
-  "run_id": "97f221f531fd4ebaabeba89e074a129e",
-  "date": "2026-11-28",
-  "stage": "2200",
-  "stage_label": "晚间复盘",
+  "run_id": "74f9f18bbaf64b5b80c4ad0e487558bf",
+  "date": "2026-11-30",
+  "stage": "0800",
+  "stage_label": "盘前计划",
   "mode": "live",
-  "started_at": "2026-11-28T06:28:06.614949+08:00",
-  "as_of_time": "2026-11-28T22:00:00+08:00",
-  "status": "NON_TRADING_DAY",
+  "started_at": "2026-11-30T14:56:33.680187+08:00",
+  "as_of_time": "2026-11-30T08:00:00+08:00",
+  "status": "OUTSIDE_STAGE_WINDOW",
   "warnings": [
-    "休市；未采集或生成伪行情报告"
+    "超出阶段时间窗。历史阶段只可读取已保存快照，不能用当前接口倒填。"
   ],
   "errors": [],
   "data_quality": {
@@ -23,5 +23,5 @@
   "market": {},
   "eliminations": [],
   "missing_factors": [],
-  "finished_at": "2026-11-28T06:28:06.688317+08:00"
+  "finished_at": "2026-11-30T14:56:33.731808+08:00"
 }
