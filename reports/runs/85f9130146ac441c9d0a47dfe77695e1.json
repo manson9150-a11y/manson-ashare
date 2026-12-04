@@ -1,0 +1,21 @@
+{
+  "run_id": "85f9130146ac441c9d0a47dfe77695e1",
+  "date": "2026-12-04",
+  "stage": "0800",
+  "status": "MISSING_PREDECESSOR",
+  "started_at": "2026-12-04T08:16:48.115743+08:00",
+  "finished_at": "2026-12-04T08:16:48.188456+08:00",
+  "source_success_rate": null,
+  "failed_sources": [],
+  "stock_count": 0,
+  "sector_count": 0,
+  "candidate_count": 0,
+  "google_docs": {
+    "status": "SYNCED",
+    "sent": 0,
+    "failed": 0,
+    "current_report": "DEGRADED_LOCAL_ONLY"
+  },
+  "dashboard_updated_at": "2026-12-04T08:16:48.188448+08:00",
+  "errors": []
+}

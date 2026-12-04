@@ -1,0 +1,67 @@
+{
+  "run_id": "85f9130146ac441c9d0a47dfe77695e1",
+  "date": "2026-12-04",
+  "stage": "0800",
+  "stage_label": "盘前计划",
+  "mode": "live",
+  "started_at": "2026-12-04T08:16:48.115743+08:00",
+  "as_of_time": "2026-12-04T08:16:48.115743+08:00",
+  "status": "MISSING_PREDECESSOR",
+  "warnings": [
+    "缺少有效正式前序：2026-12-03 2200；不重新海选。"
+  ],
+  "errors": [],
+  "data_quality": {
+    "status": "RED"
+  },
+  "pools": {
+    "POOL_A": [],
+    "POOL_B": [],
+    "POOL_C": []
+  },
+  "sectors": [],
+  "market": {},
+  "eliminations": [],
+  "missing_factors": [],
+  "schedule_version": 2,
+  "scheduled_for": "2026-12-04T08:00:00+08:00",
+  "schedule_delay_seconds": 1008.115743,
+  "source_logs": [],
+  "source_success_rate": null,
+  "failed_sources": [],
+  "stock_count": 0,
+  "sector_count": 0,
+  "candidate_count": 0,
+  "dashboard_updated_at": "2026-12-04T08:16:48.188448+08:00",
+  "finished_at": "2026-12-04T08:16:48.188456+08:00",
+  "next_scheduled_at": "2026-12-04T12:00:00+08:00",
+  "active_schedule": [
+    {
+      "stage": "0800",
+      "label": "盘前计划",
+      "time": "08:00",
+      "deadline": "09:10"
+    },
+    {
+      "stage": "1200",
+      "label": "午间验证",
+      "time": "12:00",
+      "deadline": "12:45"
+    },
+    {
+      "stage": "2200",
+      "label": "晚间复盘",
+      "time": "22:00",
+      "deadline": "23:59"
+    }
+  ],
+  "limit_pool": [],
+  "quotes": [],
+  "factors": {},
+  "google_docs": {
+    "status": "SYNCED",
+    "sent": 0,
+    "failed": 0,
+    "current_report": "DEGRADED_LOCAL_ONLY"
+  }
+}
