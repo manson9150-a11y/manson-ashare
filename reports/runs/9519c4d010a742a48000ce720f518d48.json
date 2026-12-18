@@ -1,0 +1,27 @@
+{
+  "run_id": "9519c4d010a742a48000ce720f518d48",
+  "date": "2026-12-19",
+  "stage": "2200",
+  "stage_label": "晚间复盘",
+  "mode": "live",
+  "started_at": "2026-12-19T02:36:13.663387+08:00",
+  "as_of_time": "2026-12-19T22:00:00+08:00",
+  "status": "NON_TRADING_DAY",
+  "warnings": [
+    "休市；未采集或生成伪行情报告"
+  ],
+  "errors": [],
+  "data_quality": {
+    "status": "RED"
+  },
+  "pools": {
+    "POOL_A": [],
+    "POOL_B": [],
+    "POOL_C": []
+  },
+  "sectors": [],
+  "market": {},
+  "eliminations": [],
+  "missing_factors": [],
+  "finished_at": "2026-12-19T02:36:13.735044+08:00"
+}
