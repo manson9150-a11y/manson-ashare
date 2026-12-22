@@ -1,11 +1,11 @@
 {
-  "run_id": "f528cab619a2465c945ae731a8a8487a",
+  "run_id": "1ec4224133384c0d8f24a1b5a236377f",
   "date": "2026-12-22",
-  "stage": "0800",
-  "stage_label": "盘前计划",
+  "stage": "1200",
+  "stage_label": "午间验证",
   "mode": "live",
-  "started_at": "2026-12-22T13:56:03.602377+08:00",
-  "as_of_time": "2026-12-22T08:00:00+08:00",
+  "started_at": "2026-12-22T18:56:05.487594+08:00",
+  "as_of_time": "2026-12-22T12:00:00+08:00",
   "status": "OUTSIDE_STAGE_WINDOW",
   "warnings": [
     "超出阶段时间窗。历史阶段只可读取已保存快照，不能用当前接口倒填。"
@@ -23,5 +23,5 @@
   "market": {},
   "eliminations": [],
   "missing_factors": [],
-  "finished_at": "2026-12-22T13:56:03.673174+08:00"
+  "finished_at": "2026-12-22T18:56:05.532221+08:00"
 }
