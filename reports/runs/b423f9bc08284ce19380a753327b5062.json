@@ -1,0 +1,27 @@
+{
+  "run_id": "b423f9bc08284ce19380a753327b5062",
+  "date": "2027-01-02",
+  "stage": "2200",
+  "stage_label": "晚间复盘",
+  "mode": "live",
+  "started_at": "2027-01-02T05:08:13.779105+08:00",
+  "as_of_time": "2027-01-02T22:00:00+08:00",
+  "status": "CALENDAR_UNVERIFIED",
+  "warnings": [
+    "2027 交易日历未核验，禁止按工作日猜测"
+  ],
+  "errors": [],
+  "data_quality": {
+    "status": "RED"
+  },
+  "pools": {
+    "POOL_A": [],
+    "POOL_B": [],
+    "POOL_C": []
+  },
+  "sectors": [],
+  "market": {},
+  "eliminations": [],
+  "missing_factors": [],
+  "finished_at": "2027-01-02T05:08:13.816042+08:00"
+}
