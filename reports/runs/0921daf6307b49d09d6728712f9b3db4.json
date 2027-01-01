@@ -1,0 +1,27 @@
+{
+  "run_id": "0921daf6307b49d09d6728712f9b3db4",
+  "date": "2027-01-01",
+  "stage": "0800",
+  "stage_label": "盘前计划",
+  "mode": "live",
+  "started_at": "2027-01-01T13:51:56.839576+08:00",
+  "as_of_time": "2027-01-01T08:00:00+08:00",
+  "status": "CALENDAR_UNVERIFIED",
+  "warnings": [
+    "2027 交易日历未核验，禁止按工作日猜测"
+  ],
+  "errors": [],
+  "data_quality": {
+    "status": "RED"
+  },
+  "pools": {
+    "POOL_A": [],
+    "POOL_B": [],
+    "POOL_C": []
+  },
+  "sectors": [],
+  "market": {},
+  "eliminations": [],
+  "missing_factors": [],
+  "finished_at": "2027-01-01T13:51:56.915311+08:00"
+}
